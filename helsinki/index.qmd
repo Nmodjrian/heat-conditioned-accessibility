@@ -1,0 +1,69 @@
+---
+title: "Heat-Conditioned Accessibility"
+subtitle: "Helsinki replication with trajectory data"
+author: "N. Modjrian"
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    smooth-scroll: true
+    code-fold: true
+    code-tools: false
+    theme: cosmo
+    page-layout: full
+    fig-align: center
+    fig-cap-location: bottom
+---
+
+::: {.callout-note}
+## Work in progress
+This page follows the structure of the [Toronto proof-of-concept](../index.qmd). Sections are filled as the notebooks in `helsinki/notebooks/` are completed.
+:::
+
+# Overview
+
+Helsinki applies the same chain as Toronto, with one change at the end: observed behaviour comes from trajectory data, so the heat sensitivity parameter $\lambda$ can be estimated from route choice instead of assumed.
+
+**Urban form + meteorology → spatial UTCI → thermal network impedance → heat-conditioned accessibility → observed route choice**
+
+# 1. Study area and spatial context
+
+# 2. Urban form and thermal-model inputs
+
+# 3. Thermal scenarios
+
+## How often Helsinki exceeds each UTCI threshold
+
+## Scenario types
+
+# 4. From meteorology to spatial thermal stress
+
+# 5. From thermal surface to thermal walking network
+
+# 6. Accessibility setup
+
+# 7. Accessibility loss
+
+# 8. Observed city bike response
+
+# 9. Observed trajectories and route choice
+
+## Do routes avoid heat?
+
+## Estimating $\lambda$
+
+# 10. Linking modelled accessibility and observed mobility
+
+# 11. Robustness and sensitivity
+
+# 12. Toronto and Helsinki compared
+
+# 13. What the Helsinki analysis supports
+
+# 14. What it does not establish
+
+# 15. Remaining limitations
+
+# Reproducibility
+
+Data sources, vintages, software versions and notebook order.

@@ -1,13 +1,19 @@
 project:
   type: website
   output-dir: docs
+  # Only these pages are published. Notebooks are not rendered to the site.
+  render:
+    - index.qmd
+    - helsinki/index.qmd
 
 website:
   title: "Heat-Conditioned Accessibility"
   navbar:
     left:
       - href: index.qmd
-        text: Home
+        text: Toronto
+      - href: helsinki/index.qmd
+        text: Helsinki
 
 format:
   html:

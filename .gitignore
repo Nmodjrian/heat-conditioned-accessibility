@@ -39,3 +39,25 @@ data/mobile/*
 !data/mobile/raw/.gitkeep
 !data/mobile/interim/.gitkeep
 notebooks/cache/
+
+# Helsinki: data and generated outputs
+helsinki/data/raw/*
+!helsinki/data/raw/.gitkeep
+
+helsinki/data/interim/*
+!helsinki/data/interim/.gitkeep
+
+helsinki/data/processed/*
+!helsinki/data/processed/.gitkeep
+
+helsinki/outputs/*
+!helsinki/outputs/.gitkeep
+
+# Helsinki trajectories: personal data, never commit
+helsinki/data/trajectories/*
+!helsinki/data/trajectories/raw/
+!helsinki/data/trajectories/interim/
+helsinki/data/trajectories/raw/*
+!helsinki/data/trajectories/raw/.gitkeep
+helsinki/data/trajectories/interim/*
+!helsinki/data/trajectories/interim/.gitkeep
