@@ -38,20 +38,27 @@ CITY = "Helsinki"
 TIMEZONE = "Europe/Helsinki"
 TARGET_CRS = "EPSG:3067"  # ETRS-TM35FIN, metric, national standard
 
-# DECIDE: centre and extent. An 8 km square on the city centre is roughly half sea.
-CENTER_QUERY = "Helsinki Central Station, Helsinki, Finland"
-STUDY_SIZE_M = 8_000
-# DECIDE: Toronto used a 2 km thermal pilot inside the 8 km network.
-# Here the thermal domain should cover the whole walking network being analysed.
-THERMAL_SIZE_M = None
+# The analysis area is HSL fare zone A. Origins and results are limited to it.
+STUDY_ZONE = "A"
 
+# Data (walking network, urban form, SOLWEIG) is prepared for zone A plus this buffer,
+# so that every route starting inside zone A stays inside the modelled area:
+# 600 s at 1.4 m/s is 840 m, rounded up.
+DOMAIN_BUFFER_M = 1_000
+
+# Urban form and SOLWEIG are processed in square tiles of this size.
+TILE_SIZE_M = 2_000
 RESOLUTION_M = 5
 
+# The pilot tile is the tile containing this point (Kaisaniemi, next to the weather station).
+# DECIDE: move it if another part of zone A is a better first test.
+PILOT_LAT, PILOT_LON = 60.1756, 24.9414
+
 # --- Thermal scenarios -----------------------------------------------------
-# DECIDE: restrict to the period covered by the trajectory data.
+# DECIDE: restrict to the period covered by the mobility and trajectory data.
 START_DATE = "2025-06-01"
 END_DATE = "2025-08-31"
-ANCHOR_DATE = None          # DECIDE after UTCI screening (notebook 05)
+ANCHOR_DATE = None          # DECIDE: "2025-07-25" is the hottest day and Toronto's anchor date
 ANALYSIS_HOUR = 15          # Toronto value; consider hourly runs at 60°N
 N_HOT_DAYS = 6
 HOT_QUANTILE = 0.90
